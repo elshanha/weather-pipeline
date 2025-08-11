@@ -1,0 +1,45 @@
+{
+  "coord": {
+    "lon": 49.892,
+    "lat": 40.3777
+  },
+  "weather": [
+    {
+      "id": 800,
+      "main": "Clear",
+      "description": "clear sky",
+      "icon": "01n"
+    }
+  ],
+  "base": "stations",
+  "main": {
+    "temp": 25.03,
+    "feels_like": 25.49,
+    "temp_min": 25.03,
+    "temp_max": 25.03,
+    "pressure": 1014,
+    "humidity": 73,
+    "sea_level": 1014,
+    "grnd_level": 1013
+  },
+  "visibility": 10000,
+  "wind": {
+    "speed": 4.12,
+    "deg": 330
+  },
+  "clouds": {
+    "all": 0
+  },
+  "dt": 1754849515,
+  "sys": {
+    "type": 1,
+    "id": 8841,
+    "country": "AZ",
+    "sunrise": 1754790386,
+    "sunset": 1754840717
+  },
+  "timezone": 14400,
+  "id": 587084,
+  "name": "Baku",
+  "cod": 200
+}

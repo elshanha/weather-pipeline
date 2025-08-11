@@ -1,0 +1,7 @@
+polars
+pandas
+requests
+dotenv
+sqlalchemy
+psycopg2-binary
+pyarrow

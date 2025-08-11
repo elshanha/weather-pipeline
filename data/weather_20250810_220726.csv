@@ -1,0 +1,2 @@
+base,visibility,dt,timezone,id,name,cod,coord_lon,coord_lat,main_temp,main_feels_like,main_temp_min,main_temp_max,main_pressure,main_humidity,main_sea_level,main_grnd_level,wind_speed,wind_deg,clouds_all,sys_type,sys_id,sys_country,sys_sunrise,sys_sunset,weather_id,weather_main,weather_description,weather_icon
+stations,10000,1754848723,14400,587084,Baku,200,49.892,40.3777,26.03,26.03,26.03,26.03,1014,69,1014,1013,3.09,340,0,1,8841,AZ,1754790386,1754840717,800,Clear,clear sky,01n
